@@ -1,0 +1,3 @@
+# This file ensures the models directory is tracked by git
+# Actual model files (.pkl, .json) should be in .gitignore
+
